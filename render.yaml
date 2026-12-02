@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: vermilion-walking-tour
+    runtime: static
+    buildCommand: echo 'Static site assets ready'
+    staticPublishPath: outputs
